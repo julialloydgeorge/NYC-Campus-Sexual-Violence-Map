@@ -38,8 +38,8 @@ img{
 }
 
 .container{
-    margin: auto;
-    max-width: 20px;
+    margin: 20;
+    max-width: 600px;
 }
 
 h2{
@@ -75,7 +75,8 @@ figcaption{
         }
 
     .container{
-        margin: 600px;
+        margin: auto;
+     max-width: 600px;
     }
 
 
